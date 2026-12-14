@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="422" viewBox="0 0 880 422" role="img" aria-labelledby="title desc">
+<title id="title">OrvethCode — Bento developer profile</title>
+<desc id="desc">OrvethCode. Creating useful digital tools. Interests: web development, automation, AI. Tools: JavaScript, Python, React, Node.js. Building and learning.</desc>
+<defs><pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#d0d7de"/></pattern></defs>
+<rect x="0" y="0" width="880" height="422" rx="16" fill="#ffffff"/>
+<rect x="12" y="12" width="544" height="228" rx="14" fill="#f6f8fa" stroke="#d0d7de"/>
+<rect x="568" y="12" width="300" height="228" rx="14" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="36" y="42" font-family="monospace" font-size="11" font-weight="600" fill="#59636e" text-anchor="start" letter-spacing="1.4">01 / HELLO, WORLD.</text>
+<circle cx="513" cy="38" r="4" fill="#187b35"/>
+<text x="36" y="105" font-family="Arial, Helvetica, sans-serif" font-size="51" font-weight="700" fill="#1f2328" text-anchor="start" letter-spacing="-2">OrvethCode</text>
+<text x="36" y="139" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#59636e" text-anchor="start" letter-spacing="0">Creating useful digital tools.</text>
+<path d="M36 163H532" stroke="#d0d7de"/>
+<rect x="36" y="181" width="140" height="32" rx="7" fill="#eaeef2" stroke="#d0d7de"/>
+<text x="106.0" y="201" font-family="monospace" font-size="11" font-weight="600" fill="#1f2328" text-anchor="middle" letter-spacing="0">WEB DEVELOPMENT</text>
+<rect x="186" y="181" width="118" height="32" rx="7" fill="#eaeef2" stroke="#d0d7de"/>
+<text x="245.0" y="201" font-family="monospace" font-size="11" font-weight="600" fill="#1f2328" text-anchor="middle" letter-spacing="0">AUTOMATION</text>
+<rect x="314" y="181" width="108" height="32" rx="7" fill="#eaeef2" stroke="#d0d7de"/>
+<text x="368.0" y="201" font-family="monospace" font-size="11" font-weight="600" fill="#1f2328" text-anchor="middle" letter-spacing="0">AI SYSTEMS</text>
+<text x="592" y="42" font-family="monospace" font-size="11" font-weight="600" fill="#59636e" text-anchor="start" letter-spacing="1.4">02 / DEVELOPER</text>
+<rect x="588" y="57" width="260" height="112" rx="10" fill="url(#dots)"/>
+<circle cx="718" cy="113" r="49" fill="#f6f8fa" stroke="#d0d7de"/>
+<path d="M698 96l-18 17 18 17 M738 96l18 17-18 17 M726 91l-16 44" fill="none" stroke="#1f2328" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="718" y="191" font-family="monospace" font-size="12" font-weight="600" fill="#59636e" text-anchor="middle" letter-spacing="0.5">BUILD / LEARN / REPEAT</text>
+<rect x="12" y="252" width="344" height="158" rx="14" fill="#f6f8fa" stroke="#d0d7de"/>
+<rect x="368" y="252" width="188" height="158" rx="14" fill="#f6f8fa" stroke="#d0d7de"/>
+<rect x="568" y="252" width="300" height="158" rx="14" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="32" y="280" font-family="monospace" font-size="11" font-weight="600" fill="#59636e" text-anchor="start" letter-spacing="1.4">03 / TECH STACK</text>
+<rect x="32" y="300" width="48" height="48" rx="10" fill="#f7df1e"/>
+<text x="56" y="330" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#24292f" text-anchor="middle">JS</text>
+<text x="56" y="369" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#59636e" text-anchor="middle" letter-spacing="0">JavaScript</text>
+<rect x="112" y="300" width="48" height="48" rx="10" fill="#3776ab"/>
+<text x="136" y="330" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#ffffff" text-anchor="middle">PY</text>
+<text x="136" y="369" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#59636e" text-anchor="middle" letter-spacing="0">Python</text>
+<rect x="192" y="300" width="48" height="48" rx="10" fill="#61dafb"/>
+<text x="216" y="330" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#17252a" text-anchor="middle">RE</text>
+<text x="216" y="369" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#59636e" text-anchor="middle" letter-spacing="0">React</text>
+<rect x="272" y="300" width="48" height="48" rx="10" fill="#43853d"/>
+<text x="296" y="330" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#ffffff" text-anchor="middle">N</text>
+<text x="296" y="369" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="400" fill="#59636e" text-anchor="middle" letter-spacing="0">Node.js</text>
+<text x="388" y="280" font-family="monospace" font-size="11" font-weight="600" fill="#59636e" text-anchor="start" letter-spacing="1.4">04 / STATUS</text>
+<rect x="388" y="301" width="148" height="26" rx="13" fill="#dafbe1"/>
+<circle cx="401" cy="314" r="3.5" fill="#187b35"/>
+<text x="412" y="318" font-family="monospace" font-size="10" font-weight="600" fill="#187b35" text-anchor="start" letter-spacing="0">IN PROGRESS</text>
+<text x="388" y="353" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#1f2328" text-anchor="start" letter-spacing="0">Building</text>
+<text x="388" y="377" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#59636e" text-anchor="start" letter-spacing="0">&amp; learning.</text>
+<text x="588" y="280" font-family="monospace" font-size="11" font-weight="600" fill="#59636e" text-anchor="start" letter-spacing="1.4">05 / EXPLORING</text>
+<rect x="752" y="299" width="9" height="9" rx="2" fill="#eaeef2"/>
+<rect x="764" y="299" width="9" height="9" rx="2" fill="#eaeef2"/>
+<rect x="776" y="299" width="9" height="9" rx="2" fill="#eaeef2"/>
+<rect x="788" y="299" width="9" height="9" rx="2" fill="#187b35"/>
+<rect x="800" y="299" width="9" height="9" rx="2" fill="#eaeef2"/>
+<rect x="812" y="299" width="9" height="9" rx="2" fill="#eaeef2"/>
+<rect x="824" y="299" width="9" height="9" rx="2" fill="#eaeef2"/>
+<rect x="752" y="311" width="9" height="9" rx="2" fill="#eaeef2"/>
+<rect x="764" y="311" width="9" height="9" rx="2" fill="#eaeef2"/>
+<rect x="776" y="311" width="9" height="9" rx="2" fill="#187b35"/>
+<rect x="788" y="311" width="9" height="9" rx="2" fill="#187b35"/>
+<rect x="800" y="311" width="9" height="9" rx="2" fill="#187b35"/>
+<rect x="812" y="311" width="9" height="9" rx="2" fill="#eaeef2"/>
+<rect x="824" y="311" width="9" height="9" rx="2" fill="#eaeef2"/>
+<rect x="752" y="323" width="9" height="9" rx="2" fill="#eaeef2"/>
+<rect x="764" y="323" width="9" height="9" rx="2" fill="#187b35"/>
+<rect x="776" y="323" width="9" height="9" rx="2" fill="#187b35"/>
+<rect x="788" y="323" width="9" height="9" rx="2" fill="#187b35"/>
+<rect x="800" y="323" width="9" height="9" rx="2" fill="#187b35"/>
+<rect x="812" y="323" width="9" height="9" rx="2" fill="#187b35"/>
+<rect x="824" y="323" width="9" height="9" rx="2" fill="#eaeef2"/>
+<rect x="752" y="335" width="9" height="9" rx="2" fill="#187b35"/>
+<rect x="764" y="335" width="9" height="9" rx="2" fill="#187b35"/>
+<rect x="776" y="335" width="9" height="9" rx="2" fill="#187b35"/>
+<rect x="788" y="335" width="9" height="9" rx="2" fill="#187b35"/>
+<rect x="800" y="335" width="9" height="9" rx="2" fill="#187b35"/>
+<rect x="812" y="335" width="9" height="9" rx="2" fill="#187b35"/>
+<rect x="824" y="335" width="9" height="9" rx="2" fill="#187b35"/>
+<rect x="752" y="347" width="9" height="9" rx="2" fill="#eaeef2"/>
+<rect x="764" y="347" width="9" height="9" rx="2" fill="#eaeef2"/>
+<rect x="776" y="347" width="9" height="9" rx="2" fill="#187b35"/>
+<rect x="788" y="347" width="9" height="9" rx="2" fill="#187b35"/>
+<rect x="800" y="347" width="9" height="9" rx="2" fill="#187b35"/>
+<rect x="812" y="347" width="9" height="9" rx="2" fill="#eaeef2"/>
+<rect x="824" y="347" width="9" height="9" rx="2" fill="#eaeef2"/>
+<rect x="752" y="359" width="9" height="9" rx="2" fill="#eaeef2"/>
+<rect x="764" y="359" width="9" height="9" rx="2" fill="#eaeef2"/>
+<rect x="776" y="359" width="9" height="9" rx="2" fill="#187b35"/>
+<rect x="788" y="359" width="9" height="9" rx="2" fill="#187b35"/>
+<rect x="800" y="359" width="9" height="9" rx="2" fill="#187b35"/>
+<rect x="812" y="359" width="9" height="9" rx="2" fill="#eaeef2"/>
+<rect x="824" y="359" width="9" height="9" rx="2" fill="#eaeef2"/>
+<text x="588" y="322" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#1f2328" text-anchor="start" letter-spacing="0">Curiosity</text>
+<text x="588" y="346" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#59636e" text-anchor="start" letter-spacing="0">over comfort.</text>
+<text x="588" y="382" font-family="monospace" font-size="10" font-weight="600" fill="#187b35" text-anchor="start" letter-spacing="0">// KEEP EXPLORING</text>
+</svg>

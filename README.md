@@ -1,16 +1,13 @@
-## Hi there 👋
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/bento-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/bento-light.svg">
+    <img src="./assets/bento-dark.svg" alt="OrvethCode — Creating useful digital tools. Web development, automation, AI systems. JavaScript, Python, React, Node.js. Building and learning." width="880">
+  </picture>
+</p>
 
-<!--
-**OrvethCode/OrvethCode** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <a href="https://github.com/OrvethCode?tab=repositories">Explore repositories ↗</a>
+  &nbsp; · &nbsp;
+  <a href="https://github.com/OrvethCode?tab=stars">Discover interests ↗</a>
+</p>
